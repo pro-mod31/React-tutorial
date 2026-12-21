@@ -22,6 +22,7 @@ import DisplayShareCounter from './components/DisplayShareCounter'
 import ShareCounterButton from './components/ShareCounterButton'
 import MultipleStateRegsterForm from './components/MultipleStateRegsterForm'
 import FruitArray from './components/FruitArray'
+import AddFruitArray from './components/AddFruitArray'
 
 
 function App() {
@@ -127,6 +128,7 @@ function App() {
 
 
       <FruitArray/>
+      <AddFruitArray/>
 
       
       

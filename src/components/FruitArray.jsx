@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 
 function FruitArray() {
     const[Fruits , setFruits] = useState([
-        "Apple","Banana","orange"
+        "Apple","Banana","orange","mango"
     ])
   return (
     <div>
@@ -11,10 +11,10 @@ function FruitArray() {
         </h1>
         {Fruits.map((fruit , index)=>{
         return(
-            
             <h3 key = {index}>
                 {index + 1}.{fruit}
             </h3>
+            
         )
         })}
     </div>
