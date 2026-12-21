@@ -21,6 +21,7 @@ import DisplayShare from './components/DisplayShare'
 import DisplayShareCounter from './components/DisplayShareCounter'
 import ShareCounterButton from './components/ShareCounterButton'
 import MultipleStateRegsterForm from './components/MultipleStateRegsterForm'
+import FruitArray from './components/FruitArray'
 
 
 function App() {
@@ -123,6 +124,9 @@ function App() {
       {/* <Password/>
 
       <InputLabel /> */}
+
+
+      <FruitArray/>
 
       
       
